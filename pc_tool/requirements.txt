@@ -1,0 +1,8 @@
+numpy
+pillow
+# per i fotogrammi video (tasto V) e per il comando "bibs":
+opencv-python
+# solo per il comando "bibs" (riconoscimento pettorali). Scarica anche PyTorch: diversi GB.
+# Su un PC senza GPU conviene PyTorch CPU: https://pytorch.org/get-started/locally/
+easyocr
+# per il comando "compose" serve ffmpeg installato nel sistema (https://ffmpeg.org)
